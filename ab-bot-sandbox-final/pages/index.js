@@ -1,0 +1,1 @@
+import dynamic from 'next/dynamic'; const ChatWidget = dynamic(() => import('../components/ChatWidget'), { ssr: false }); export default function Home(){ return (<div><h1>AB‑Bot Sandbox</h1><p>Chatbot demo for ScitecThailand.com products.</p><ChatWidget/></div>);}
